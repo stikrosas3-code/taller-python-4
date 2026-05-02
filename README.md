@@ -8,4 +8,4 @@ Este proyecto contiene:
 - Bucles (while, for)
 - Validaciones y comparaciones
 
-Autor: Jefferson
+Autor: Jefferson Stick Barragan Rosas 
